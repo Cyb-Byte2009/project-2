@@ -1,0 +1,1 @@
+module.exports = {Rock: 4, Water: 2, Flying: 2};

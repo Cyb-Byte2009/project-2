@@ -1,0 +1,1 @@
+module.exports = ["Electric", "Psychic", "Ice", "Dragon", "Dark", "Ghost", "Poison", "Ground", "Normal"];
