@@ -10,4 +10,4 @@ const bst = {
 
 bst.total= Object.values(bst).reduce((sum, val) => sum + val, 0); // 550
 
-module.exports = bst;
+export default bst;
