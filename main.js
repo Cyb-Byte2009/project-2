@@ -1,4 +1,4 @@
-import Chart from 'chart.js'; 
+import Chart from 'chart.js/auto';
 import bst from './volcarona/bst.js';
 
 const ctx = document.getElementById('myChart').getContext('2d');

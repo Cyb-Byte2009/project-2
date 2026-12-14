@@ -20,5 +20,8 @@
   "homepage": "https://github.com/Cyb-Byte2009/project-2#readme",
   "devDependencies": {
     "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.3"
   }
 }
