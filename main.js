@@ -9,9 +9,9 @@ const myChart = new Chart(ctx, {
         datasets: [{
             label: 'Volcarona BST',
             data: [bst.hp, bst.attack, bst.defense, bst.special_attack, bst.special_defense, bst.speed],
-            backgroundColor: 'rgba(230, 138, 33, 0.94)',
-            borderColor: 'rgb(199, 58, 58)',
-            borderWidth: 1
+            backgroundColor: 'rgba(233, 124, 36, 0.94)',
+            borderColor: 'rgb(0, 0, 0)',
+            borderWidth: 5
         }]
     },
     options: {
